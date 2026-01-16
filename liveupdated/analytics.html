@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Analytics | PulseTrade Pro</title>
+
+  <!-- MUST be in this order -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/analytics.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <h2>PulseTrade</h2>
+  <a href="index.html">Dashboard</a>
+  <a href="markets.html">Markets</a>
+  <a class="active" href="analytics.html">Analytics</a>
+</aside>
+
+<main class="content">
+  <h1>Market Analytics</h1>
+
+  <div class="analytics-grid">
+
+    <div class="analytics-card">
+      <h3>Momentum</h3>
+      <div id="momentumValue" class="value neutral">WAITING</div>
+      <p>Short-term price acceleration</p>
+    </div>
+
+    <div class="analytics-card">
+      <h3>Order Flow</h3>
+      <div id="flowValue" class="value neutral">WAITING</div>
+      <p>Buy vs sell trade pressure</p>
+    </div>
+
+    <div class="analytics-card">
+      <h3>Volatility</h3>
+      <div id="volatilityValue" class="value neutral">WAITING</div>
+      <p>Price expansion detection</p>
+    </div>
+
+    <div class="analytics-card">
+      <h3>Latency</h3>
+      <div id="latencyValue" class="value">-- ms</div>
+      <p>Exchange → browser delay</p>
+    </div>
+
+  </div>
+</main>
+
+<script type="module" src="core/stream.js"></script>
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>

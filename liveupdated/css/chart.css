@@ -1,0 +1,36 @@
+#chart {
+  width: 100%;
+  background: #02060d;
+  border: 1px solid #00eaff;
+}
+
+.candle-up {
+  stroke: #00ff99;
+  fill: #00ff99;
+}
+
+.candle-down {
+  stroke: #ff4d4d;
+  fill: #ff4d4d;
+}
+.controls {
+  margin-bottom: 10px;
+}
+
+.controls button {
+  background: #02060d;
+  color: #00eaff;
+  border: 1px solid #00eaff;
+  padding: 6px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #00eaff;
+  color: #000;
+}
+.controls button.active {
+  background: #00eaff;
+  color: #000;
+}

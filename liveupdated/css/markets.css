@@ -1,0 +1,49 @@
+/* ================================
+   MARKETS PAGE STYLES
+================================ */
+
+.market-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.market-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 18px;
+  margin-bottom: 10px;
+
+  background: rgba(0, 0, 0, 0.65);
+  border-left: 4px solid #00eaff;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.market-list li:hover {
+  background: rgba(0, 234, 255, 0.08);
+  transform: translateX(4px);
+}
+
+.market-symbol {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.market-price {
+  font-size: 15px;
+}
+
+.market-change.up {
+  color: #00ff99;
+}
+
+.market-change.down {
+  color: #ff4d4d;
+}
+.market-volume {
+  font-size: 14px;
+  color: #aaaaaa;
+}

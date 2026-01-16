@@ -1,0 +1,96 @@
+/* ================================
+   ABOUT PAGE STYLES
+================================ */
+
+.about-container {
+  max-width: 900px;
+  margin-top: 20px;
+}
+
+/* Main intro card */
+.about-hero {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 28px;
+  border-left: 5px solid #00eaff;
+  margin-bottom: 30px;
+}
+
+.about-hero h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.about-hero p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #bdf6ff;
+}
+
+/* Section cards */
+.about-section {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 24px;
+  margin-bottom: 24px;
+  border-left: 4px solid #00eaff;
+}
+
+.about-section h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.about-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #c6f8ff;
+}
+
+/* Feature list */
+.feature-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.feature-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 14px;
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+/* Tech stack grid */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.tech-item {
+  background: rgba(0, 234, 255, 0.08);
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+/* Highlight box */
+.highlight-box {
+  background: rgba(0, 255, 153, 0.08);
+  border-left: 4px solid #00ff99;
+  padding: 18px;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Footer note */
+.about-footer {
+  margin-top: 30px;
+  font-size: 13px;
+  color: #9bdde8;
+  text-align: center;
+}

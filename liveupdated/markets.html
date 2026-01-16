@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Markets | PulseTrade Pro</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/markets.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <h2>PulseTrade</h2>
+  <a href="index.html">Dashboard</a>
+  <a href="markets.html">Markets</a>
+  <a href="analytics.html">Analytics</a>
+  <a href="about.html">About</a>
+</aside>
+
+<main class="content">
+  <h2>Market Watch</h2>
+
+  <ul class="market-list">
+    <li onclick="switchSymbol('btcusdt')">
+      <span class="market-symbol">BTC / USDT</span>
+    </li>
+
+    <li onclick="switchSymbol('ethusdt')">
+      <span class="market-symbol">ETH / USDT</span>
+    </li>
+
+    <li onclick="switchSymbol('solusdt')">
+      <span class="market-symbol">SOL / USDT</span>
+    </li>
+  </ul>
+</main>
+
+<script type="module" src="core/stream.js"></script>
+</body>
+</html>

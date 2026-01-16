@@ -1,0 +1,29 @@
+.sidebar {
+  width: 220px;
+  background: #02060d;
+  position: fixed;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #00eaff;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.sidebar a:hover {
+  color: #00ff99;
+}
+
+.content {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}

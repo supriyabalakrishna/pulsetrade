@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PulseTrade Pro</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2>PulseTrade</h2>
+    <a href="index.html">Dashboard</a>
+    <a href="markets.html">Markets</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="about.html">About</a>
+  </aside>
+
+  <main class="content">
+
+  <header class="topbar">
+    <h2 id="symbol">BTCUSDT</h2>
+    <span id="latency">-- ms</span>
+  </header>
+
+  <section class="card">
+    <h3>Live Price</h3>
+    <div id="price">--</div>
+    <div id="momentum">WAITING</div>
+  </section>
+  <div class="controls">
+  <button onclick="setTimeframe(1)">1s</button>
+  <button onclick="setTimeframe(5)">5s</button>
+  <button onclick="setTimeframe(60)">1m</button>
+  <button onclick="startReplay()">Replay</button>
+</div>
+
+
+  <section class="card">
+    <h3>Live Candlestick Chart (1s)</h3>
+    <canvas id="chart" width="900" height="400"></canvas>
+  </section>
+
+  <section class="card">
+  <h3>Order Flow</h3>
+
+  <div class="flow-bar">
+    <div id="sellBar" class="sell-bar">SELL</div>
+    <div id="buyBar" class="buy-bar">BUY</div>
+  </div>
+
+  <div id="flowText">WAITING</div>
+</section>
+
+
+</main>
+
+<script type="module" src="core/stream.js"></script>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/chart.js"></script>
+
+</body>
+</html>
